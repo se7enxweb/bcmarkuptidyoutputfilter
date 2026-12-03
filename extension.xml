@@ -3,6 +3,7 @@
     <metadata>
         <name>BC Markup Tidy Output Filter</name>
         <version>0.1.0</version>
+        <status>deprecated</status>
         <copyright>Copyright (C) 1999 - 2019 Brookins Consulting. All rights reserved.</copyright>
         <license>GNU General Public License</license>
         <info_url>https://github.com/brookinsconsulting/bcmarkuptidyoutputfilter</info_url>

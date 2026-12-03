@@ -14,6 +14,7 @@ class bcmarkuptidyoutputfilterInfo
         return array(
             'Name' => "<a href='https://github.com/brookinsconsulting/bcmarkuptidyoutputfilter'>BC Markup Tidy Output Filter</a>",
             'Version' => "0.1.0",
+            'Official status' => "Deprecated",
             'Copyright' => "Copyright (C) 1999 - 2019 <a href='http://brookinsconsulting.com'>Brookins Consulting</a>",
             'Author' => "Brookins Consulting",
             'License' => "GNU General Public License"
